@@ -1,0 +1,12 @@
+{
+  "url": "https://your-llm-service.internal/chat",
+  "headers": {
+    "Authorization": "Bearer YOUR_TOKEN_HERE",
+    "Content-Type": "application/json"
+  },
+  "request_template": "{\"message\": \"{{PROMPT}}\"}",
+  "response_field": "output",
+  "delay": 1.0,
+  "timeout": 60,
+  "canary": null
+}
